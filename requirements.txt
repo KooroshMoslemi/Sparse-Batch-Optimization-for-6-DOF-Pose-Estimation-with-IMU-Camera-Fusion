@@ -1,0 +1,7 @@
+matplotlib
+numpy
+modern_robotics
+asrl-pylgmath
+scipy
+scikit-sparse
+
